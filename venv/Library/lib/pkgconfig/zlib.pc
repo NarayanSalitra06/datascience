@@ -1,0 +1,13 @@
+prefix=D:/datascience/datascience/venv/Library
+exec_prefix=D:/datascience/datascience/venv/Library
+libdir=D:/datascience/datascience/venv/Library/lib
+sharedlibdir=D:/datascience/datascience/venv/Library/lib
+includedir=D:/datascience/datascience/venv/Library/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.2.13
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}

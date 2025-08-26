@@ -1,0 +1,8 @@
+this this the data science project 
+
+conda create -p venv python -->  this command is user to create enviroment for python 
+conda activate venv/ --> command to activate venv 
+pip install -r requirements.txt --> this command is user to install libraries in requirements.txt
+
+pip install ipykernel--> specifix kernel to jupiter note book
+
